@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phòng luyện đề · NET Study</title>
+<link rel="stylesheet" href="assets/phong-luyen-de.css">
+<link rel="stylesheet" href="assets/quan-tri.css">
+<link rel="stylesheet" href="assets/ma-kich-hoat.css">
+<script src="assets/icons.js" defer></script>
+<script src="assets/ma-kich-hoat.js" defer></script>
+<script src="assets/phong-luyen-de.js" defer></script>
+<script src="assets/quan-tri.js" defer></script>
+</head>
+<body>
+<div id="app"></div>
+<script>
+    // Hai vai trò dùng cùng một trang gốc để chia sẻ dữ liệu của bản xem thử.
+    if (new URLSearchParams(location.search).get("khu") === "quan-tri") {
+        document.querySelector("#app").id = "admin";
+        document.title = "Quản trị Phòng luyện đề · NET Study";
+    }
+</script>
+</body>
+</html>
